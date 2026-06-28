@@ -155,7 +155,7 @@ ProjekAkhir/
 
 ### Install APK Langsung
 
-1. Download file APK dari [Releases](https://github.com/hoyimontclair/ProjekAkhir/releases)
+1. Download file APK dari [Releases](https://github.com/hoyimontclair/ProjekAkhir/releases/tag/v1.0.0)
 2. Buka file APK di HP Android
 3. Izinkan instalasi dari sumber tidak dikenal
 4. Klik Install
