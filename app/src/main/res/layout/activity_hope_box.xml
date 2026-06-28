@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background_soft">
+
+    <!-- Watermark -->
+    <TextView
+        android:id="@+id/watermark_hope"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/watermark"
+        android:textSize="12sp"
+        android:textColor="@color/watermark_color"
+        android:textStyle="bold"
+        android:alpha="0.5"
+        android:clickable="false"
+        android:focusable="false"
+        android:padding="8dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/hope_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Kotak Harapan"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:contentDescription="Kotak Harapan"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="60dp" />
+
+    <TextView
+        android:id="@+id/hope_message"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Simpan kenangan baik untuk mengingatkan bahwa kamu berharga"
+        android:textSize="16sp"
+        android:gravity="center"
+        android:padding="16dp"
+        android:contentDescription="Simpan kenangan baik"
+        app:layout_constraintTop_toBottomOf="@+id/hope_title"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- Add buttons -->
+    <LinearLayout
+        android:id="@+id/add_buttons"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        app:layout_constraintTop_toBottomOf="@+id/hope_message"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_margin="16dp">
+
+        <Button
+            android:id="@+id/btn_add_photo"
+            android:layout_width="0dp"
+            android:layout_height="56dp"
+            android:layout_weight="1"
+            android:text="Foto"
+            android:textSize="14sp"
+            android:contentDescription="Tambah foto kenangan"
+            android:minHeight="48dp"
+            android:layout_marginEnd="4dp" />
+
+        <Button
+            android:id="@+id/btn_add_voice"
+            android:layout_width="0dp"
+            android:layout_height="56dp"
+            android:layout_weight="1"
+            android:text="Suara"
+            android:textSize="14sp"
+            android:contentDescription="Rekam pesan suara"
+            android:minHeight="48dp"
+            android:layout_marginStart="4dp"
+            android:layout_marginEnd="4dp" />
+
+        <Button
+            android:id="@+id/btn_add_text"
+            android:layout_width="0dp"
+            android:layout_height="56dp"
+            android:layout_weight="1"
+            android:text="Pesan"
+            android:textSize="14sp"
+            android:contentDescription="Tambah pesan positif"
+            android:minHeight="48dp"
+            android:layout_marginStart="4dp" />
+
+    </LinearLayout>
+
+    <!-- Items list -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/hope_box_recycler"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:contentDescription="Daftar kenangan tersimpan"
+        app:layout_constraintTop_toBottomOf="@+id/add_buttons"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_margin="8dp" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

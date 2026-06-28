@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background_soft">
+
+    <!-- Watermark -->
+    <TextView
+        android:id="@+id/watermark_routine"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/watermark"
+        android:textSize="12sp"
+        android:textColor="@color/watermark_color"
+        android:textStyle="bold"
+        android:alpha="0.5"
+        android:clickable="false"
+        android:focusable="false"
+        android:padding="8dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/routine_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Rutinitas Hari Ini"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:contentDescription="Rutinitas harian"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="60dp" />
+
+    <LinearLayout
+        android:id="@+id/checklist_container"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        app:layout_constraintTop_toBottomOf="@+id/routine_title"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_margin="24dp">
+
+        <CheckBox
+            android:id="@+id/routine_1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Makan"
+            android:textSize="20sp"
+            android:padding="16dp"
+            android:minHeight="48dp"
+            android:contentDescription="Sudah makan hari ini? Centang jika sudah" />
+
+        <CheckBox
+            android:id="@+id/routine_2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Minum Obat"
+            android:textSize="20sp"
+            android:padding="16dp"
+            android:minHeight="48dp"
+            android:contentDescription="Sudah minum obat? Centang jika sudah" />
+
+        <CheckBox
+            android:id="@+id/routine_3"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Keluar Rumah 5 Menit"
+            android:textSize="20sp"
+            android:padding="16dp"
+            android:minHeight="48dp"
+            android:contentDescription="Sudah keluar rumah 5 menit? Centang jika sudah" />
+
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/progress_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="0 dari 3 selesai"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:contentDescription="0 dari 3 rutinitas tercapai"
+        app:layout_constraintTop_toBottomOf="@+id/checklist_container"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="20dp" />
+
+    <Button
+        android:id="@+id/btn_save_routine"
+        android:layout_width="0dp"
+        android:layout_height="64dp"
+        android:text="Selesai"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:contentDescription="Simpan rutinitas harian"
+        android:minHeight="48dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_margin="24dp" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

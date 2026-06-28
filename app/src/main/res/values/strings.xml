@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Mental Care</string>
+    <string name="watermark">Kamilia Hoyi</string>
+    <string name="mood_title">Suasana Hati Hari Ini</string>
+    <string name="emergency_button">SAYA BUTUH BANTUAN</string>
+    <string name="routine_title">Rutinitas Harian</string>
+    <string name="hope_box_title">Kotak Harapan</string>
+    <string name="export_title">Bagikan Ringkasan</string>
+</resources>
